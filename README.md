@@ -17,37 +17,34 @@ A website safety checker that analyzes domains for potential scams by checking:
 ### Installation
 
 ```bash
-# Install all dependencies (root, client, and server)
-npm run install:all
+# Install all dependencies (root and client)
+npm install
 ```
 
 ### Development
 
 ```bash
-# Run both client and server concurrently
+# Run the client and the real Worker API (via wrangler dev) together
 npm run dev
 
 # Or run separately:
 npm run dev:client  # Client on http://localhost:5173
-npm run dev:server  # Server on http://localhost:3001
+npm run dev:api     # Worker API on http://localhost:8787
+
+# Scoring tests
+npm test
 ```
 
 ### Production Build
 
 ```bash
-npm run build
-npm start
+npm run build   # client only; the Worker deploys via Workers Builds
 ```
 
 ## Environment Variables
 
-Copy the example file and add your API keys:
-
-```bash
-cp server/.env.example server/.env
-```
-
-Edit `server/.env` with your API keys:
+The Worker reads its keys as Cloudflare secrets (`wrangler secret put NAME`). For local
+`wrangler dev`, put them in `worker/.dev.vars` (never commit it):
 
 | Variable | Required | Description |
 |----------|----------|-------------|
@@ -86,17 +83,12 @@ scam-checker/
 │   ├── index.html
 │   ├── package.json
 │   └── vite.config.js
-├── server/                 # Express.js backend
+├── worker/                 # Cloudflare Worker API (the only backend)
 │   ├── checks/             # Individual check modules
-│   │   ├── reddit.js
-│   │   ├── google.js
-│   │   ├── domain.js
-│   │   ├── ssl.js
-│   │   ├── reputation.js
-│   │   └── dns.js
-│   ├── index.js            # Express server & API routes
-│   ├── package.json
-│   └── .env.example
+│   ├── scoring.js          # Trust score
+│   ├── scoring.test.mjs    # npm test
+│   ├── index.js            # Routes, cache, SSE stream
+│   └── wrangler.toml
 ├── package.json            # Root workspace config
 ├── .gitignore
 └── README.md

@@ -32,6 +32,12 @@ const CORS = {
 // if cross-isolate caching is needed (free tier: 100k reads/day).
 const cache = new Map()
 const CACHE_TTL_MS = 60 * 60 * 1000 // 1 hour
+const CACHE_MAX = 500 // keys are user-supplied domains, so cap growth per isolate
+
+function remember(key, response) {
+  if (cache.size >= CACHE_MAX) cache.delete(cache.keys().next().value) // Map keeps insertion order: drop the oldest
+  cache.set(key, { _ts: Date.now(), response })
+}
 
 function extractDomain(input) {
   try {
@@ -148,10 +154,15 @@ async function handleCheck(request, env) {
   const cached = cache.get(cacheKey)
   const acceptSSE = (request.headers.get('accept') || '').includes('text/event-stream')
 
-  // Cache hits are only served as JSON. SSE clients always run fresh so they
-  // get streaming events (the XHR on the frontend reads SSE format incrementally).
-  if (cached && Date.now() - cached._ts < CACHE_TTL_MS && !acceptSSE) {
-    return jsonResponse({ ...cached.response, cached: true })
+  // A fresh cached scan is served without re-running the checks, so repeat scans
+  // do not spend paid search credits. The website always asks for the SSE stream,
+  // so a hit there is sent as a single `done` event, which the client accepts.
+  if (cached && Date.now() - cached._ts < CACHE_TTL_MS) {
+    const hit = { ...cached.response, cached: true }
+    if (!acceptSSE) return jsonResponse(hit)
+    return new Response(`event: done\ndata: ${JSON.stringify(hit)}\n\n`, {
+      headers: { ...CORS, 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-cache, no-transform' },
+    })
   }
 
   // ── Non-staggered: single-shot JSON ──
@@ -159,7 +170,7 @@ async function handleCheck(request, env) {
     try {
       const checks = await runAllChecks(domain, env)
       const response = buildResponse(domain, url, checks)
-      cache.set(cacheKey, { _ts: Date.now(), response })
+      remember(cacheKey, response)
       return jsonResponse(response)
     } catch (err) {
       console.error('Check error:', err)
@@ -191,7 +202,7 @@ async function handleCheck(request, env) {
       const community = await runCommunityChecks(domain, env)
       const allChecks = [...core, ...community]
       const final = buildResponse(domain, url, allChecks, { complete: true })
-      cache.set(cacheKey, { _ts: Date.now(), response: final })
+      remember(cacheKey, final)
       await send('done', final)
     } catch (err) {
       console.error('SSE error:', err)

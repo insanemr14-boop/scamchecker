@@ -12,12 +12,12 @@ Repo: `insanemr14-boop/scamchecker` · production branch: `main`
 ```
 client/   React 18 + Vite 5 + Tailwind 4 SPA          -> Cloudflare Pages
 worker/   Cloudflare Worker API (the real backend)    -> Cloudflare Workers
-server/   Express port of the same checks             -> local dev only, NOT deployed
 ```
 
-`worker/checks/*` and `server/checks/*` are parallel implementations of the same
-six checks. **A fix to a check must be applied to both** or local dev and
-production will disagree.
+The Express copy in `server/` was removed on 2026-11-29: it had drifted far from
+`worker/` and had no trust score. Run the real Worker locally with
+`npm run dev:api` (wrangler dev on :8787; the Vite dev proxy points there).
+`npm test` runs `worker/scoring.test.mjs`.
 
 ## How the pieces talk
 
@@ -47,11 +47,8 @@ wrong):
 | Build output directory | `client/dist`                      |
 | Root directory         | blank (`/`)                        |
 
-The root `build` script builds **only** the client. It must stay that way:
-`server/` has no build step, so chaining `npm run build --workspace=server`
-onto it makes every Cloudflare build fail with `Missing script: "build"` —
-after the client has already built successfully, which makes the log read as
-though the client was at fault.
+The root `build` script builds **only** the client. Keep it that way: the
+Worker deploys separately through Workers Builds.
 
 Pages environment variables:
 

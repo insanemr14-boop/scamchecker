@@ -4,16 +4,14 @@
   "description": "Website scam checker - checks Reddit, Google, domain age, SSL, and reputation",
   "private": true,
   "workspaces": [
-    "client",
-    "server"
+    "client"
   ],
   "scripts": {
-    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev": "concurrently \"npm run dev:api\" \"npm run dev:client\"",
     "dev:client": "npm run dev --workspace=client",
-    "dev:server": "npm run dev --workspace=server",
+    "dev:api": "wrangler dev --config worker/wrangler.toml --port 8787",
     "build": "npm run build --workspace=client",
-    "start": "npm run start --workspace=server",
-    "install:all": "npm install && npm install --workspace=client && npm install --workspace=server"
+    "test": "node --test worker/scoring.test.mjs"
   },
   "devDependencies": {
     "concurrently": "^8.2.2",
