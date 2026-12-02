@@ -23,8 +23,10 @@ import payments from './safest-ways-to-pay-online.js'
 import scammed from './what-to-do-if-you-have-been-scammed-online.js'
 import holiday2026 from './holiday-shopping-scams-2026.js'
 import deliveryTexts from './fake-delivery-text-scams.js'
+import charity from './charity-scams-how-to-check-before-you-donate.js'
 
 export const GUIDES = [
+  charity,
   holiday2026,
   howToTell,
   fakeStore,
