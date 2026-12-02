@@ -7,6 +7,11 @@ export default {
   body: `
 <p class="lead">The traditional advice for spotting phishing was to look for bad grammar, generic greetings and obvious errors. That advice is now actively harmful, because it teaches people that a well-written message is safe. Generative tools have made fluent, correctly formatted, personalised phishing cheap to produce at scale.</p>
 
+<figure>
+<img src="/images/guides/how-to-recognise-phishing-messages-hero.webp" alt="How to Recognise a Phishing Message: Email, SMS and WhatsApp: header illustration" width="1200" height="630" loading="eager" decoding="async">
+</figure>
+
+
 <p>What has not changed is the structure. A phishing message has a job to do, and that job constrains its shape in ways the writing quality cannot hide.</p>
 
 <h2>The structure every phishing message shares</h2>
@@ -20,6 +25,10 @@ export default {
 <p><strong>A single action, performed away from the message</strong> — click this link, call this number, scan this code, open this attachment, reply with a code. This is the only irreducible part. A phishing message that cannot get you to leave and act elsewhere has achieved nothing.</p>
 
 <p>That third element is the useful one, because it suggests a defence that does not depend on judging the message at all: <em>perform the action independently instead</em>. Do the thing the message wants — check the account, look at the parcel, verify the payment — but by your own route.</p>
+
+<figure>
+<img src="/images/guides/how-to-recognise-phishing-messages-outline.webp" alt="In this article: The structure every phishing message shares; Signals that still discriminate; Channel-specific notes; The one rule that covers all of it; If you already clicked" width="1200" height="680" loading="lazy" decoding="async">
+</figure>
 
 <h2>Signals that still discriminate</h2>
 

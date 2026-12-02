@@ -7,6 +7,11 @@ export default {
   body: `
 <p class="lead">The most effective phishing does not rely on a convincing page. Copying a page is trivial — the HTML is right there. What the attacker actually needs is a web address that survives a glance.</p>
 
+<figure>
+<img src="/images/guides/lookalike-domains-and-typosquatting-hero.webp" alt="Lookalike Domains: How Scammers Copy a Web Address You Trust: header illustration" width="1200" height="630" loading="eager" decoding="async">
+</figure>
+
+
 <p>That is a harder problem, and there is a well-developed toolkit for solving it. Knowing the techniques is what turns a glance into a reliable check.</p>
 
 <h2>First: how to read a domain name</h2>
@@ -18,6 +23,10 @@ export default {
 <p>So in <code>www.paypal.com.account-verify.xyz</code>, the registered domain is <code>account-verify.xyz</code>. The words <code>paypal</code> and <code>com</code> are just subdomain labels the attacker typed. The site has no connection to PayPal whatsoever.</p>
 
 <p>Once you read from the right, most of these attacks fail immediately.</p>
+
+<figure>
+<img src="/images/guides/lookalike-domains-and-typosquatting-outline.webp" alt="In this article: First: how to read a domain name; The techniques; Why phones are harder; How to defend against all of these at once; Checking a suspicious address safely" width="1200" height="680" loading="lazy" decoding="async">
+</figure>
 
 <h2>The techniques</h2>
 

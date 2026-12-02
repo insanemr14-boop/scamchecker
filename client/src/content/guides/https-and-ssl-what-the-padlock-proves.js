@@ -7,6 +7,11 @@ export default {
   body: `
 <p class="lead">"Check for the padlock" is the most repeated piece of online safety advice, and it is now close to useless as a fraud check. Not because it is wrong — the padlock does mean something — but because what it means has almost nothing to do with whether the site will steal your money.</p>
 
+<figure>
+<img src="/images/guides/https-and-ssl-what-the-padlock-proves-hero.webp" alt="HTTPS and the Padlock: What It Actually Proves About a Website: header illustration" width="1200" height="630" loading="eager" decoding="async">
+</figure>
+
+
 <p>The great majority of phishing sites use HTTPS. They have padlocks. The padlock is not lying to you; people are simply reading a claim it never made.</p>
 
 <h2>What the padlock actually claims</h2>
@@ -21,6 +26,10 @@ export default {
 <p>Read point two carefully, because it is where the misunderstanding lives. The certificate proves the server controls <em>the domain name you typed</em>. If you typed a scammer's domain, the certificate faithfully confirms you have reached the scammer, securely and without interference.</p>
 
 <p>Encryption protects the channel. It says nothing about the character of the party at the other end.</p>
+
+<figure>
+<img src="/images/guides/https-and-ssl-what-the-padlock-proves-outline.webp" alt="In this article: What the padlock actually claims; Why nearly every scam site has one now; The three validation levels; How to actually read a certificate; The case that matters most: the lookalike domain" width="1200" height="680" loading="lazy" decoding="async">
+</figure>
 
 <h2>Why nearly every scam site has one now</h2>
 

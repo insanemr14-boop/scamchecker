@@ -7,6 +7,11 @@ export default {
   body: `
 <p class="lead">Fake online stores are mass-produced. The same handful of templates, the same stolen photography, the same policy text with the company name swapped out. Once you have seen the pattern, they become difficult to miss — which is fortunate, because they are advertised heavily on social platforms and search results, and most people meet them mid-purchase rather than while browsing carefully.</p>
 
+<figure>
+<img src="/images/guides/how-to-spot-a-fake-online-store-hero.webp" alt="How to Spot a Fake Online Store Before You Pay: header illustration" width="1200" height="630" loading="eager" decoding="async">
+</figure>
+
+
 <p>Here is the anatomy of one, and the two-minute check that identifies it.</p>
 
 <h2>The business model, briefly</h2>
@@ -16,6 +21,10 @@ export default {
 <p>A fake store is a short-term operation. Set up a storefront from an off-the-shelf template, populate it with product images scraped from real retailers, price everything far below market, buy advertising aggressively, and collect payments for goods that will never ship. Some send nothing at all. Others send a worthless item — a cheap ring instead of a watch, an empty envelope with tracking — because a delivery confirmation makes disputes considerably harder.</p>
 
 <p>Everything about the site is optimised for a few weeks of conversion before the complaints catch up. That is why the tells cluster where they do.</p>
+
+<figure>
+<img src="/images/guides/how-to-spot-a-fake-online-store-outline.webp" alt="In this article: The business model, briefly; The signals, in order of reliability; The two-minute check; If you have already paid" width="1200" height="584" loading="lazy" decoding="async">
+</figure>
 
 <h2>The signals, in order of reliability</h2>
 

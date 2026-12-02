@@ -7,6 +7,11 @@ export default {
   body: `
 <p class="lead">When people ask how to shop safely online, they usually mean "how do I tell the good sellers from the bad ones". That is worth doing, but it is the harder half of the problem and it fails occasionally no matter how careful you are.</p>
 
+<figure>
+<img src="/images/guides/safest-ways-to-pay-online-hero.webp" alt="The Safest Ways to Pay Online, Ranked by How Easily You Get Your Money Back: header illustration" width="1200" height="630" loading="eager" decoding="async">
+</figure>
+
+
 <p>The easier half is choosing a payment method that survives being wrong. Fraud protection is not really a property of the seller. It is a property of how you paid.</p>
 
 <p>Here is the ranking, from strongest to weakest.</p>
@@ -27,6 +32,10 @@ export default {
 </ul>
 
 <p>For anything from a seller you do not already know and trust, this is the answer.</p>
+
+<figure>
+<img src="/images/guides/safest-ways-to-pay-online-outline.webp" alt="In this article: Credit card — strongest protection; Payment processors with buyer protection; Debit card — moderate protection; Buy-now-pay-later — varies, read the terms; Bank transfer — very weak; Cryptocurrency — effectively no protection; Gift cards — no protection, and a certain sign of fraud" width="1200" height="908" loading="lazy" decoding="async">
+</figure>
 
 <h2>2. Payment processors with buyer protection</h2>
 

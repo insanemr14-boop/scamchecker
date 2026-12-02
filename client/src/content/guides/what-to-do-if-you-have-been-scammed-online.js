@@ -7,6 +7,11 @@ export default {
   body: `
 <p class="lead">If you have just realised you were scammed, the useful thing to know is that the window for recovering money is measured in hours and days, not weeks. Almost everything that determines whether you get your money back happens early. Work through this in order.</p>
 
+<figure>
+<img src="/images/guides/what-to-do-if-you-have-been-scammed-online-hero.webp" alt="What to Do If You Have Been Scammed Online: A Step-by-Step Recovery Guide: header illustration" width="1200" height="630" loading="eager" decoding="async">
+</figure>
+
+
 <p>Before anything else: stop communicating with the scammer, but do not delete anything. Every message, receipt, screenshot and transaction reference is evidence you will need in the next hour.</p>
 
 <h2>Step 1: Stop the payment, if it is still stoppable</h2>
@@ -23,6 +28,10 @@ export default {
 </ul>
 
 <p>When you call, be brief and factual: the amount, the date, the merchant name as it appears on your statement, and the fact that you did not receive what you paid for or were deceived about what you were buying.</p>
+
+<figure>
+<img src="/images/guides/what-to-do-if-you-have-been-scammed-online-outline.webp" alt="In this article: Step 1: Stop the payment, if it is still stoppable; Step 2: Work out what else they have; Step 3: Turn on two-factor authentication; Step 4: Report it; Step 5: Assemble your evidence properly; Step 6: Expect the follow-up scam; What recovery actually looks like" width="1200" height="872" loading="lazy" decoding="async">
+</figure>
 
 <h2>Step 2: Work out what else they have</h2>
 

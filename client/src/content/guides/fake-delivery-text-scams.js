@@ -7,6 +7,11 @@ export default {
   body: `
 <p class="lead">The missed parcel text is successful for a simple reason: it is usually true that you are waiting for a parcel. The message does not need to know what you ordered or from whom. It only needs to arrive on a day when a delivery is plausible, which for most people is most days.</p>
 
+<figure>
+<img src="/images/guides/fake-delivery-text-scams-hero.webp" alt="Fake Delivery Texts: How the Missed Parcel Scam Works: header illustration" width="1200" height="630" loading="eager" decoding="async">
+</figure>
+
+
 <h2>How the scam works</h2>
 
 <p>The message is short. A parcel could not be delivered, or is being held, or needs a customs payment. There is a link. The link opens a page styled like a well-known courier and asks you to confirm your address and pay a small amount, often less than the price of a coffee.</p>
@@ -18,6 +23,10 @@ export default {
 <li>The details are sold on.</li>
 <li>Days later you receive a phone call from someone claiming to be your bank's fraud team, who already knows your name, address and card number. That call is the second stage, and it is where the larger losses happen.</li>
 </ul>
+
+<figure>
+<img src="/images/guides/fake-delivery-text-scams-outline.webp" alt="In this article: How the scam works; How to tell a real message from a fake one; The safe habit; If you clicked the link; The follow-up call" width="1200" height="680" loading="lazy" decoding="async">
+</figure>
 
 <h2>How to tell a real message from a fake one</h2>
 

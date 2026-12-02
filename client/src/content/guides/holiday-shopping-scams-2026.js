@@ -7,6 +7,11 @@ export default {
   body: `
 <p class="lead">Scam activity follows the shopping calendar. The weeks from Black Friday to Christmas are when people buy from retailers they have never used, expect parcels they cannot keep track of, and decide quickly because the deal ends tonight. Every one of those habits is something a scammer can use.</p>
 
+<figure>
+<img src="/images/guides/holiday-shopping-scams-2026-hero.webp" alt="Holiday Shopping Scams 2026: What to Watch for This Black Friday: header illustration" width="1200" height="630" loading="eager" decoding="async">
+</figure>
+
+
 <p>This guide covers what consumer protection bodies and fraud researchers are warning about this season, and the specific check that defeats each one.</p>
 
 <h2>What is different this year</h2>
@@ -16,6 +21,10 @@ export default {
 <p>Fraud researchers report that fake holiday-themed stores multiplied through the autumn, and that scammers now build storefronts much as real retailers do: seasonal banners, countdown timers, polished product pages. Identity-verification firms are also warning about adverts made with AI, including fake celebrity endorsements and video that looks like a real brand campaign.</p>
 
 <p>The practical consequence is that appearance tells you less than it used to. A site looking professional is no longer evidence of anything. The checks that still work are the ones a scammer cannot fake cheaply: how old the domain is, how you are asked to pay, and whether the business exists anywhere except its own website.</p>
+
+<figure>
+<img src="/images/guides/holiday-shopping-scams-2026-outline.webp" alt="In this article: What is different this year; The five scams to expect; The three checks that cover almost everything; If you have already paid" width="1200" height="584" loading="lazy" decoding="async">
+</figure>
 
 <h2>The five scams to expect</h2>
 

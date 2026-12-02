@@ -7,6 +7,11 @@ export default {
   body: `
 <p class="lead">Most advice about spotting scam websites is stuck in 2010. "Look for the padlock" was useful when certificates cost money. Today a criminal can register a domain, get a free certificate and publish a convincing storefront in under an hour, for less than the price of a coffee. The padlock proves the connection is encrypted. It proves nothing about who is on the other end.</p>
 
+<figure>
+<img src="/images/guides/how-to-tell-if-a-website-is-a-scam-hero.webp" alt="How to Tell If a Website Is a Scam: 12 Checks That Actually Work: header illustration" width="1200" height="630" loading="eager" decoding="async">
+</figure>
+
+
 <p>These are the checks that still discriminate between a real business and a fraud, roughly in the order of how much signal they carry.</p>
 
 <h2>1. Check how old the domain is</h2>
@@ -24,6 +29,10 @@ export default {
   <li><strong>1 to 6 months</strong> — elevated risk. Look for corroboration elsewhere before paying.</li>
   <li><strong>Over 2 years</strong> — meaningfully reassuring, though not proof. Scammers occasionally buy aged domains precisely to defeat this check.</li>
 </ul>
+
+<figure>
+<img src="/images/guides/how-to-tell-if-a-website-is-a-scam-outline.webp" alt="In this article: Check how old the domain is; Look for a real, verifiable postal address; Test the contact details before you buy, not after; Look at how they want to be paid; Read the reviews sceptically — and read the bad ones first; Compare the price against reality; Check the site against the brand it claims to be" width="1200" height="908" loading="lazy" decoding="async">
+</figure>
 
 <h2>2. Look for a real, verifiable postal address</h2>
 

@@ -7,6 +7,11 @@ export default {
   body: `
 <p class="lead">Of all the checks you can run on an unfamiliar website, registration date carries the most signal for the least effort. It is public, it is cheap to look up, and unlike almost everything else on a web page, the site owner cannot edit it.</p>
 
+<figure>
+<img src="/images/guides/what-domain-age-tells-you-hero.webp" alt="What Domain Age Tells You About a Website (And What It Does Not): header illustration" width="1200" height="630" loading="eager" decoding="async">
+</figure>
+
+
 <p>But it is routinely misread — in both directions. Here is what the number actually means.</p>
 
 <h2>Why domain age works as a signal</h2>
@@ -18,6 +23,10 @@ export default {
 <p>The whole model depends on the domain being disposable. Nobody invests three years of reputation into an asset they plan to abandon by Christmas. So the population of scam sites skews overwhelmingly young, and the population of very old domains is overwhelmingly legitimate.</p>
 
 <p>This is a statistical statement, not a rule about any individual site — which is the source of most misreadings.</p>
+
+<figure>
+<img src="/images/guides/what-domain-age-tells-you-outline.webp" alt="In this article: Why domain age works as a signal; How to read the number; The three ways domain age misleads you; Reading it alongside the other signals; Where the data comes from; The practical version" width="1200" height="776" loading="lazy" decoding="async">
+</figure>
 
 <h2>How to read the number</h2>
 
