@@ -2,7 +2,7 @@
  * The guide library.
  *
  * Each guide is a plain module exporting { slug, title, description, updated,
- * body }, where `body` is a trusted HTML string authored in this repo — not
+ * body }, where `body` is a trusted HTML string authored in this repo: not
  * user input, and never rendered through React. The build writes each one to a
  * real static file (see `seoFilesPlugin` in vite.config.js), so the prose is
  * present in the initial HTML rather than injected after hydration.

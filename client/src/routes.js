@@ -1,5 +1,5 @@
 /**
- * The site's route table — the single source of truth.
+ * The site's route table: the single source of truth.
  *
  * Imported by both `App.jsx` (to decide what to render) and `vite.config.js`
  * (to emit sitemap.xml and _redirects at build time). Keeping one list means a
@@ -13,7 +13,7 @@ export const INFO_ROUTES = ['about', 'privacy', 'terms', 'contact', 'how-it-work
 
 /**
  * Error pages. Routable so the app can render them, but deliberately kept out
- * of the sitemap and disallowed in robots.txt — a synthetic error page in the
+ * of the sitemap and disallowed in robots.txt: a synthetic error page in the
  * index is wasted crawl budget at best.
  */
 export const ERROR_ROUTES = ['404', '500']
@@ -34,7 +34,7 @@ export const PAGE_ROUTES = [...INFO_ROUTES, ...ERROR_ROUTES, ...UTILITY_ROUTES]
  * These are NOT SPA routes. Each is written to a real static HTML file at build
  * time with its prose already in the markup, because the SPA shell serves an
  * empty <div id="root"> and an article nobody can read without executing
- * JavaScript is not much of an article. App.jsx never sees these paths — the
+ * JavaScript is not much of an article. App.jsx never sees these paths: the
  * server answers them with their own files.
  *
  * Listed here anyway so the sitemap has one source of truth.
@@ -51,7 +51,7 @@ export const SITEMAP_ROUTES = ['', ...INFO_ROUTES, GUIDE_INDEX_ROUTE]
  * Per-route <title> and meta description.
  *
  * The app is a single HTML file, so without this every route would inherit the
- * homepage's title and description — five URLs competing as duplicates. These
+ * homepage's title and description: five URLs competing as duplicates. These
  * are applied client-side on mount; Google renders JS, so they are picked up.
  */
 export const ROUTE_META = {
@@ -83,7 +83,7 @@ export const ROUTE_META = {
   'how-it-works': {
     title: 'How It Works – The 6 Checks Behind Every Scam Website Scan',
     description:
-      'A walkthrough of the six signals Scam Website Checker analyses — domain age, SSL, DNS, threat databases, Reddit reports and web reputation — and how to read your trust score.',
+      'A walkthrough of the six signals Scam Website Checker analyses (domain age, SSL, DNS, threat databases, Reddit reports and web reputation) and how to read your trust score.',
   },
   404: {
     title: 'Page Not Found – Scam Website Checker',

@@ -2,7 +2,7 @@ export default {
   slug: 'how-to-tell-if-a-website-is-a-scam',
   title: 'How to Tell If a Website Is a Scam: 12 Checks That Actually Work',
   description:
-    'A practical checklist for judging whether a website is legitimate — domain age, contact details, payment methods, reviews, and the signals that matter more than a padlock icon.',
+    'A practical checklist for judging whether a website is legitimate: domain age, contact details, payment methods, reviews, and the signals that matter more than a padlock icon.',
   updated: '2026-08-19',
   body: `
 <p class="lead">Most advice about spotting scam websites is stuck in 2010. "Look for the padlock" was useful when certificates cost money. Today a criminal can register a domain, get a free certificate and publish a convincing storefront in under an hour, for less than the price of a coffee. The padlock proves the connection is encrypted. It proves nothing about who is on the other end.</p>
@@ -25,13 +25,13 @@ export default {
 <p>Rough guidance:</p>
 
 <ul>
-  <li><strong>Under 30 days</strong> — treat as high risk. Legitimate new businesses exist, but they are heavily outnumbered.</li>
-  <li><strong>1 to 6 months</strong> — elevated risk. Look for corroboration elsewhere before paying.</li>
-  <li><strong>Over 2 years</strong> — meaningfully reassuring, though not proof. Scammers occasionally buy aged domains precisely to defeat this check.</li>
+  <li><strong>Under 30 days</strong>: treat as high risk. Legitimate new businesses exist, but they are heavily outnumbered.</li>
+  <li><strong>1 to 6 months</strong>: elevated risk. Look for corroboration elsewhere before paying.</li>
+  <li><strong>Over 2 years</strong>: meaningfully reassuring, though not proof. Scammers occasionally buy aged domains precisely to defeat this check.</li>
 </ul>
 
 <figure>
-<img src="/images/guides/how-to-tell-if-a-website-is-a-scam-outline.webp" alt="In this article: Check how old the domain is; Look for a real, verifiable postal address; Test the contact details before you buy, not after; Look at how they want to be paid; Read the reviews sceptically — and read the bad ones first; Compare the price against reality; Check the site against the brand it claims to be" width="1200" height="908" loading="lazy" decoding="async">
+<img src="/images/guides/how-to-tell-if-a-website-is-a-scam-outline.webp" alt="In this article: Check how old the domain is; Look for a real, verifiable postal address; Test the contact details before you buy, not after; Look at how they want to be paid; Read the reviews sceptically: and read the bad ones first; Compare the price against reality; Check the site against the brand it claims to be" width="1200" height="908" loading="lazy" decoding="async">
 </figure>
 
 <h2>2. Look for a real, verifiable postal address</h2>
@@ -39,7 +39,7 @@ export default {
 <p>A legitimate business that ships physical goods or handles money has a registered address, and is usually legally obliged to publish it. A scam typically has one of the following instead:</p>
 
 <ul>
-  <li>No address at all — just a contact form.</li>
+  <li>No address at all: just a contact form.</li>
   <li>An address that is a mail-forwarding service or a virtual office.</li>
   <li>An address that, dropped into a mapping service, turns out to be a vacant lot, a residential flat, or an unrelated business.</li>
 </ul>
@@ -50,7 +50,7 @@ export default {
 
 <p>Send an email. Call the number. A real business answers, eventually. A scam site's phone number is frequently disconnected, permanently unanswered, or belongs to someone else entirely.</p>
 
-<p>Be particularly suspicious of a site that offers <em>only</em> a web form — no email address, no phone, no address. That is a deliberate design choice, and the thing it is designed to prevent is you reaching a human after your money is gone.</p>
+<p>Be particularly suspicious of a site that offers <em>only</em> a web form: no email address, no phone, no address. That is a deliberate design choice, and the thing it is designed to prevent is you reaching a human after your money is gone.</p>
 
 <h2>4. Look at how they want to be paid</h2>
 
@@ -68,7 +68,7 @@ export default {
 
 <p>That last one is worth spelling out. Sending a payment as "friends and family" waives your buyer protection entirely. Any seller who asks for it is asking you to give up your only recourse.</p>
 
-<h2>5. Read the reviews sceptically — and read the bad ones first</h2>
+<h2>5. Read the reviews sceptically: and read the bad ones first</h2>
 
 <p>Reviews are gamed constantly, so read them for texture rather than for the star rating.</p>
 
@@ -92,7 +92,7 @@ export default {
 
 <h2>7. Check the site against the brand it claims to be</h2>
 
-<p>A large category of fraud consists of near-perfect clones of real retailers on lookalike domains — an extra hyphen, a swapped letter, a different extension. The clone often copies the original's HTML wholesale, so it looks flawless.</p>
+<p>A large category of fraud consists of near-perfect clones of real retailers on lookalike domains: an extra hyphen, a swapped letter, a different extension. The clone often copies the original's HTML wholesale, so it looks flawless.</p>
 
 <p>The defence is to never navigate to such sites from a link. If you get an email or advertisement for a brand, close it, type the brand's address into your browser yourself, and check whether the offer exists there. If it only exists at the link you were sent, it does not exist.</p>
 
@@ -100,7 +100,7 @@ export default {
 
 <p>Scam sites usually have a policy page, because the absence of one is conspicuous. What they rarely have is a policy that survives reading.</p>
 
-<p>Look for: an address to return goods to, a stated time window, who pays return shipping, and a refund timeframe. Vague, self-contradictory or copy-pasted policies — sometimes still naming a different company — indicate the page exists for appearance only.</p>
+<p>Look for: an address to return goods to, a stated time window, who pays return shipping, and a refund timeframe. Vague, self-contradictory or copy-pasted policies, sometimes still naming a different company, indicate the page exists for appearance only.</p>
 
 <h2>9. Notice the quality of the writing</h2>
 
@@ -112,7 +112,7 @@ export default {
 
 <p>The padlock alone means little, but the certificate behind it carries real information. Click it and look at who it was issued to.</p>
 
-<p>A free domain-validated certificate on a shopping site handling payments is not disqualifying — most of the web uses them — but a large, established retailer will typically have an organisation-validated certificate naming the actual company. A mismatch between the certificate holder and the company the site claims to be is a strong warning.</p>
+<p>A free domain-validated certificate on a shopping site handling payments is not disqualifying, most of the web uses them, but a large, established retailer will typically have an organisation-validated certificate naming the actual company. A mismatch between the certificate holder and the company the site claims to be is a strong warning.</p>
 
 <h2>11. Search for the site's name plus "scam"</h2>
 
@@ -122,7 +122,7 @@ export default {
 
 <h2>12. Take the pressure as a signal in itself</h2>
 
-<p>Countdown timers, "only 2 left in stock", "17 people are viewing this", pop-ups warning your cart is about to expire — these are conversion tactics used by legitimate retailers too. What distinguishes fraud is the <em>function</em> of the pressure: it exists specifically to stop you doing the checks on this page.</p>
+<p>Countdown timers, "only 2 left in stock", "17 people are viewing this", pop-ups warning your cart is about to expire: these are conversion tactics used by legitimate retailers too. What distinguishes fraud is the <em>function</em> of the pressure: it exists specifically to stop you doing the checks on this page.</p>
 
 <p>If a site makes you feel you cannot afford thirty seconds to think, that feeling is the product. Close the tab. If the deal is real, it will survive a coffee break.</p>
 
@@ -130,10 +130,10 @@ export default {
 
 <p>No single check is conclusive. A young domain is not proof of fraud; a five-year-old domain is not proof of honesty. What you are doing is accumulating signals until the picture is clear enough to act on.</p>
 
-<p>In practice, a site that fails three or more of these — young domain, no verifiable address, irreversible payment only, implausible pricing — is not a borderline case. It is a scam, and the only correct action is to close the tab.</p>
+<p>In practice, a site that fails three or more of these (young domain, no verifiable address, irreversible payment only, implausible pricing) is not a borderline case. It is a scam, and the only correct action is to close the tab.</p>
 
 <p>You can run several of these checks at once with our <a href="/">free website checker</a>: it pulls domain age, certificate details, DNS records, reputation database listings and public reports into a single view, so you are not opening eight tools by hand.</p>
 
-<p>And if you have already paid, act quickly rather than waiting to be certain — the first hours matter most. Our guide on <a href="/guides/what-to-do-if-you-have-been-scammed-online/">what to do if you have been scammed online</a> covers the sequence.</p>
+<p>And if you have already paid, act quickly rather than waiting to be certain: the first hours matter most. Our guide on <a href="/guides/what-to-do-if-you-have-been-scammed-online/">what to do if you have been scammed online</a> covers the sequence.</p>
 `,
 }

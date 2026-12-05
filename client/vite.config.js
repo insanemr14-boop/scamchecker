@@ -15,8 +15,8 @@ const GUIDE_LINKS = GUIDES.slice(0, 6).map(({ slug, title, description }) => ({ 
 /**
  * Canonical origin for this build, without a trailing slash.
  *
- * Everything that names the site — canonical, og:url, hreflang, JSON-LD,
- * sitemap entries, the robots.txt Sitemap line — derives from this one value.
+ * Everything that names the site: canonical, og:url, hreflang, JSON-LD,
+ * sitemap entries, the robots.txt Sitemap line: derives from this one value.
  * Set VITE_SITE_URL in the Cloudflare Pages environment to move the site to a
  * new domain without touching any markup.
  */
@@ -81,18 +81,18 @@ ${urls}
       // ── robots.txt ──
       // Deliberately does not block AI crawlers. The old template disallowed
       // GPTBot, ClaudeBot, PerplexityBot and CCBot, which is self-defeating for
-      // a free tool that wants to be recommended — those crawlers feed the
+      // a free tool that wants to be recommended: those crawlers feed the
       // assistants people now ask "is this website a scam?".
       this.emitFile({
         type: 'asset',
         fileName: 'robots.txt',
         source: [
-          '# robots.txt — Scam Website Checker',
+          '# robots.txt: Scam Website Checker',
           '',
           'User-agent: *',
           'Allow: /',
           '',
-          '# Synthetic error pages — never useful in search results.',
+          '# Synthetic error pages: never useful in search results.',
           ...ERROR_ROUTES.map((r) => `Disallow: /${r}`),
           ...UTILITY_ROUTES.map((r) => `Disallow: /${r}/`),
           '',
@@ -118,7 +118,7 @@ ${urls}
      *
      * Each is the built SPA shell with its own <title>, description and
      * canonical substituted in, so those tags are present in the initial HTML
-     * rather than injected by React after hydration — which is both better for
+     * rather than injected by React after hydration: which is both better for
      * crawlers and what stops the five pages reading as duplicates of the
      * homepage.
      *
@@ -282,7 +282,7 @@ ${bodyHtml}
       <a class="py-1 hover:text-ink" href="/contact/">Contact us</a>
     </nav>
     <div class="border-t border-hairline pt-4">
-      <p class="text-xs leading-5">Built to help you pause, verify, and browse more safely. Results are automated signals — not a legal verdict. Always verify independently before sharing personal or financial information.</p>
+      <p class="text-xs leading-5">Built to help you pause, verify, and browse more safely. Results are automated signals: not a legal verdict. Always verify independently before sharing personal or financial information.</p>
     </div>
   </div>
 </footer>
@@ -297,7 +297,7 @@ ${bodyHtml}
       // readers and burying it would trade a useful action for a rare lead.
       const leadForm = (slug) => `  <aside class="mt-12 rounded-lg border border-hairline bg-surface-raised p-5 sm:p-6">
     <p class="text-base font-semibold text-ink">Not sure about a specific website?</p>
-    <p class="mt-1 text-sm leading-6 text-muted">Run it through the free checker — domain age, certificate, DNS and reputation listings in one pass.</p>
+    <p class="mt-1 text-sm leading-6 text-muted">Run it through the free checker: domain age, certificate, DNS and reputation listings in one pass.</p>
     <a href="/" class="mt-3 inline-block rounded-md bg-primary px-4 py-2 text-sm font-semibold text-on-primary">Check a website</a>
   </aside>
   <section class="mt-6 rounded-lg border border-hairline bg-surface p-5 sm:p-6">
@@ -307,7 +307,7 @@ ${bodyHtml}
       <input type="hidden" name="site" value="${SITE_URL}" />
       <input type="hidden" name="redirect" value="${SITE_URL}/thank-you/" />
       <input type="hidden" name="source" value="/${GUIDE_INDEX_ROUTE}/${slug}/" />
-      <input type="hidden" name="subject" value="Brand protection enquiry — ${slug}" />
+      <input type="hidden" name="subject" value="Brand protection enquiry: ${slug}" />
       <div style="position:absolute;left:-9999px" aria-hidden="true">
         <label>Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
       </div>

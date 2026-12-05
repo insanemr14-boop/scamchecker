@@ -2,7 +2,7 @@ export default {
   slug: 'how-to-recognise-phishing-messages',
   title: 'How to Recognise a Phishing Message: Email, SMS and WhatsApp',
   description:
-    'Modern phishing has no spelling mistakes and no obvious tells. What still gives it away is structure — the pretext, the urgency, and the one thing every phishing message must ask you to do.',
+    'Modern phishing has no spelling mistakes and no obvious tells. What still gives it away is structure: the pretext, the urgency, and the one thing every phishing message must ask you to do.',
   updated: '2026-08-19',
   body: `
 <p class="lead">The traditional advice for spotting phishing was to look for bad grammar, generic greetings and obvious errors. That advice is now actively harmful, because it teaches people that a well-written message is safe. Generative tools have made fluent, correctly formatted, personalised phishing cheap to produce at scale.</p>
@@ -18,13 +18,13 @@ export default {
 
 <p>Regardless of channel or story, essentially all of them contain three elements.</p>
 
-<p><strong>A pretext</strong> — a reason this message exists. Your account has a problem, a payment failed, a parcel is held, a document awaits your signature, there is unusual activity on your account.</p>
+<p><strong>A pretext</strong>: a reason this message exists. Your account has a problem, a payment failed, a parcel is held, a document awaits your signature, there is unusual activity on your account.</p>
 
-<p><strong>A reason to act now</strong> — a deadline, a threat of loss, a closing window. This is not decoration. Its function is to stop you doing the thirty seconds of checking that would defeat the whole attempt.</p>
+<p><strong>A reason to act now</strong>: a deadline, a threat of loss, a closing window. This is not decoration. Its function is to stop you doing the thirty seconds of checking that would defeat the whole attempt.</p>
 
-<p><strong>A single action, performed away from the message</strong> — click this link, call this number, scan this code, open this attachment, reply with a code. This is the only irreducible part. A phishing message that cannot get you to leave and act elsewhere has achieved nothing.</p>
+<p><strong>A single action, performed away from the message</strong>: click this link, call this number, scan this code, open this attachment, reply with a code. This is the only irreducible part. A phishing message that cannot get you to leave and act elsewhere has achieved nothing.</p>
 
-<p>That third element is the useful one, because it suggests a defence that does not depend on judging the message at all: <em>perform the action independently instead</em>. Do the thing the message wants — check the account, look at the parcel, verify the payment — but by your own route.</p>
+<p>That third element is the useful one, because it suggests a defence that does not depend on judging the message at all: <em>perform the action independently instead</em>. Do the thing the message wants (check the account, look at the parcel, verify the payment) but by your own route.</p>
 
 <figure>
 <img src="/images/guides/how-to-recognise-phishing-messages-outline.webp" alt="In this article: The structure every phishing message shares; Signals that still discriminate; Channel-specific notes; The one rule that covers all of it; If you already clicked" width="1200" height="680" loading="lazy" decoding="async">
@@ -34,7 +34,7 @@ export default {
 
 <h3>The channel does not match the claim</h3>
 
-<p>Banks do not ask for credentials by SMS. Tax authorities do not open contact through messaging apps. Delivery companies do not request customs fees through a link in a text from an unknown number. When the claimed sender and the channel do not fit, that mismatch is meaningful — and it does not require you to inspect anything technical.</p>
+<p>Banks do not ask for credentials by SMS. Tax authorities do not open contact through messaging apps. Delivery companies do not request customs fees through a link in a text from an unknown number. When the claimed sender and the channel do not fit, that mismatch is meaningful: and it does not require you to inspect anything technical.</p>
 
 <h3>The request is for something no legitimate sender asks for</h3>
 
@@ -49,7 +49,7 @@ export default {
 
 <h3>The reply address does not match the display name</h3>
 
-<p>Display names are free text and can say anything. Expand the actual sending address. Look at the registered domain, reading from the right — <code>service@paypal.security-alerts.info</code> is not PayPal, it is <code>security-alerts.info</code>.</p>
+<p>Display names are free text and can say anything. Expand the actual sending address. Look at the registered domain, reading from the right: <code>service@paypal.security-alerts.info</code> is not PayPal, it is <code>security-alerts.info</code>.</p>
 
 <h3>The link goes somewhere other than it says</h3>
 
@@ -59,7 +59,7 @@ export default {
 
 <h3>It knows something about you</h3>
 
-<p>Counter-intuitive, and important. People treat personal detail as proof of legitimacy — the message names your bank, references a real recent order, uses your full name.</p>
+<p>Counter-intuitive, and important. People treat personal detail as proof of legitimacy: the message names your bank, references a real recent order, uses your full name.</p>
 
 <p>Data breaches are ubiquitous and breach data is traded. Knowing your name, address, phone number, which bank you use, or what you ordered last week is cheap. Targeted phishing built from breach data is the fastest-growing category precisely because personal detail is so persuasive.</p>
 
@@ -75,13 +75,13 @@ export default {
 
 <h3>WhatsApp and messaging apps</h3>
 
-<p>Two patterns dominate. The <strong>impersonation of a family member</strong> — a message from an unknown number claiming to be a relative who has lost their phone, leading to an urgent request for money. Verify by calling the person on their known number, which the message will discourage.</p>
+<p>Two patterns dominate. The <strong>impersonation of a family member</strong>: a message from an unknown number claiming to be a relative who has lost their phone, leading to an urgent request for money. Verify by calling the person on their known number, which the message will discourage.</p>
 
 <p>The other is the <strong>job or investment approach</strong>: an unsolicited offer of easy remote work or returns, opening warmly and moving to a platform showing fictional profits that cannot be withdrawn without a fee.</p>
 
 <h3>QR codes</h3>
 
-<p>A QR code is a link you cannot read before following. Codes stuck over legitimate ones on parking meters, restaurant tables and payment terminals are an established technique. Most phone cameras preview the address before opening — read it. Be especially wary of a QR code that leads to a page requesting payment or login.</p>
+<p>A QR code is a link you cannot read before following. Codes stuck over legitimate ones on parking meters, restaurant tables and payment terminals are an established technique. Most phone cameras preview the address before opening: read it. Be especially wary of a QR code that leads to a page requesting payment or login.</p>
 
 <h3>Phone calls</h3>
 
@@ -95,11 +95,11 @@ export default {
 
 <p>If a message says your bank account has a problem, close it and open your banking app. If it says a parcel is held, go to the courier's site yourself and enter the tracking number. If it says a payment failed, log in the way you normally do.</p>
 
-<p>Either the problem is real and you will find it there, or it is not and you have lost nothing. This works without you having to judge whether the message was convincing — which matters, because convincing is exactly what these messages are now engineered to be.</p>
+<p>Either the problem is real and you will find it there, or it is not and you have lost nothing. This works without you having to judge whether the message was convincing: which matters, because convincing is exactly what these messages are now engineered to be.</p>
 
 <h2>If you already clicked</h2>
 
-<p>Do not panic, and do not delay. If you entered a password, change it immediately — and change it everywhere else you used the same one, starting with your email. If you entered card details, call your issuer and have the card reissued. If you gave a one-time code, contact the organisation directly at once, as someone is likely inside the account already. If you installed something or granted remote access, disconnect the device from the network and change your passwords from a different device.</p>
+<p>Do not panic, and do not delay. If you entered a password, change it immediately: and change it everywhere else you used the same one, starting with your email. If you entered card details, call your issuer and have the card reissued. If you gave a one-time code, contact the organisation directly at once, as someone is likely inside the account already. If you installed something or granted remote access, disconnect the device from the network and change your passwords from a different device.</p>
 
 <p>The full sequence, including reporting and the follow-up "recovery" scams that target people who have already lost money, is in <a href="/guides/what-to-do-if-you-have-been-scammed-online/">what to do if you have been scammed online</a>.</p>
 

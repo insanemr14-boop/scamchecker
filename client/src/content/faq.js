@@ -26,11 +26,11 @@ export const HOME_FAQ = [
   },
   {
     "q": "What should I do if I already entered my information on a scam site?",
-    "a": "Change passwords immediately, contact your bank or credit-card company, enable two-factor authentication on important accounts, monitor your credit reports, and place a fraud alert with the credit bureaus. Do not delay — the first hour is the most important."
+    "a": "Change passwords immediately, contact your bank or credit-card company, enable two-factor authentication on important accounts, monitor your credit reports, and place a fraud alert with the credit bureaus. Do not delay: the first hour is the most important."
   },
   {
     "q": "Are .com sites safer than other extensions?",
-    "a": "No. While .com is the most common extension, scam sites use every TLD (.top, .click, .xyz, .country, etc.). The extension alone does not indicate legitimacy. Always check the actual signals — domain age, SSL, DNS, reputation."
+    "a": "No. While .com is the most common extension, scam sites use every TLD (.top, .click, .xyz, .country, etc.). The extension alone does not indicate legitimacy. Always check the actual signals: domain age, SSL, DNS, reputation."
   },
   {
     "q": "How do I verify a company is real?",
@@ -46,7 +46,7 @@ export const HOME_FAQ = [
   },
   {
     "q": "How to check if a link is a scam in India?",
-    "a": "The process is the same worldwide. Paste the link into our scam website checker — it works on .in, .co.in, and any international domain. The checks are technical and reputation-based, so they apply equally to Indian e-commerce, banking, government lookalike, UPI, and investment scam sites."
+    "a": "The process is the same worldwide. Paste the link into our scam website checker: it works on .in, .co.in, and any international domain. The checks are technical and reputation-based, so they apply equally to Indian e-commerce, banking, government lookalike, UPI, and investment scam sites."
   },
   {
     "q": "What is a free scam checker?",
@@ -58,7 +58,7 @@ export const HOME_FAQ = [
   },
   {
     "q": "What is a scam website checker?",
-    "a": "A scam website checker is an automated safety tool that aggregates multiple independent data sources — domain registration records, SSL certificates, DNS configuration, malware/phishing databases, community forums, and search engine signals — to help you decide whether a site is trustworthy before you interact with it."
+    "a": "A scam website checker is an automated safety tool that aggregates multiple independent data sources (domain registration records, SSL certificates, DNS configuration, malware/phishing databases, community forums, and search engine signals) to help you decide whether a site is trustworthy before you interact with it."
   },
   {
     "q": "How to check if a website is scam or not?",

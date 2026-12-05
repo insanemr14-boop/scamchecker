@@ -95,7 +95,7 @@ export default function App() {
               Is This Website a Scam or Legit?
             </h1>
             <p className="mx-auto mt-4 max-w-xl text-base leading-7 text-muted">
-              Our free <strong className="font-semibold text-ink">scam website checker</strong> analyses domain age, SSL, DNS, reputation databases, Reddit reports, and threat intelligence — in one instant scan.
+              Our free <strong className="font-semibold text-ink">scam website checker</strong> analyses domain age, SSL, DNS, reputation databases, Reddit reports, and threat intelligence: in one instant scan.
             </p>
 
             {/* Feature badges */}

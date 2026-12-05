@@ -1,7 +1,7 @@
 /**
  * Cookie consent banner + Google Consent Mode v2.
  *
- * One file, no dependencies, no build step — the same script is served by all
+ * One file, no dependencies, no build step: the same script is served by all
  * four sites, which run on three different stacks (Astro, a React SPA and a
  * static WordPress export). Anything site-specific is read from CSS custom
  * properties, so this file never needs a per-site copy.

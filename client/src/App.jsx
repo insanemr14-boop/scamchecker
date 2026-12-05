@@ -23,12 +23,12 @@ const CHECK_TYPES = [
 
 const EXAMPLES = ['amazon.com', 'github.com', 'google.com']
 
-// Deployed Cloudflare Worker URL — env-overridable via VITE_API_BASE_URL.
+// Deployed Cloudflare Worker URL: env-overridable via VITE_API_BASE_URL.
 // Fallback to the Worker URL so the production bundle always hits the API.
 const API_BASE = import.meta.env.VITE_API_BASE_URL || 'https://scam-checker-api.techgarg0.workers.dev/api'
 
 // Canonical origin, no trailing slash. Must match the value vite.config.js
-// bakes into index.html, robots.txt and sitemap.xml — set VITE_SITE_URL once
+// bakes into index.html, robots.txt and sitemap.xml: set VITE_SITE_URL once
 // and every surface follows. Hardcoding a domain in markup is what left the
 // canonical pointing at a domain that does not resolve.
 const SITE_URL = (import.meta.env.VITE_SITE_URL || 'https://riocloud.dpdns.org').replace(/\/+$/, '')
@@ -37,7 +37,7 @@ const PENALTY = { dangerous: 35, warning: 15 }
 const ASSESSED = new Set(['safe', 'warning', 'dangerous'])
 
 /**
- * "unknown"/"error" mean a check could not run — that is absence of evidence,
+ * "unknown"/"error" mean a check could not run: that is absence of evidence,
  * not evidence of risk. Penalising them docked every site for our own upstream
  * being unavailable (a missing API key cost a legitimate site 10 points). Score
  * only the checks that actually returned a verdict, and report coverage next to
@@ -93,7 +93,7 @@ function StatusIcon({ status, className = 'size-5' }) {
 
 /**
  * Field rendering rules per check type. Renders `details` as a list of labeled rows.
- * Falls back to a JSON dump when no rule matches — but we always try the explicit rules first
+ * Falls back to a JSON dump when no rule matches: but we always try the explicit rules first
  * so the user sees structured info (age, registrar, issuer, etc.).
  */
 const FIELD_RENDERERS = {
@@ -113,7 +113,7 @@ const FIELD_RENDERERS = {
     if (!d || typeof d === 'string') return [{ label: 'Result', value: d || 'No data' }]
     return [
       // d.valid is a boolean `false` when no cert was found, which rendered as
-      // the bare word "false" — on exactly the sites where the reason matters.
+      // the bare word "false": on exactly the sites where the reason matters.
       { label: 'Status', value: d.valid === false ? 'No (no valid certificate)' : d.valid, accent: 'ssl' },
       { label: 'Issued To', value: d.issuedTo, mono: true },
       { label: 'Issuer', value: d.issuer },
@@ -380,7 +380,7 @@ function SiteFooter() {
           <a className="flex items-center gap-1.5 rounded-md py-1 hover:text-ink transition-colors" href="/contact/">Contact us</a>
         </nav>
         <div className="border-t border-hairline pt-4">
-          <p className="text-xs leading-5">Built to help you pause, verify, and browse more safely. Results are automated signals — not a legal verdict. Always verify independently before sharing personal or financial information.</p>
+          <p className="text-xs leading-5">Built to help you pause, verify, and browse more safely. Results are automated signals: not a legal verdict. Always verify independently before sharing personal or financial information.</p>
         </div>
       </div>
     </footer>
@@ -392,7 +392,7 @@ function SiteFooter() {
  * worker, which relays to info@riocloudsolutions.com over SMTP. A native form
  * POST is not subject to CORS, so this works from any static origin.
  *
- * `website` is a honeypot — bots fill it and the worker discards the message.
+ * `website` is a honeypot: bots fill it and the worker discards the message.
  */
 function LeadForm() {
   const field =
@@ -424,7 +424,7 @@ function LeadForm() {
         Send message
       </button>
       <p className="mt-3 text-sm text-muted">
-        Your details go only to our team — never sold, never added to a marketing list.
+        Your details go only to our team: never sold, never added to a marketing list.
         See the <a className="underline" href="/privacy/">privacy policy</a>.
       </p>
     </form>
@@ -464,7 +464,7 @@ function InfoPage({ kind, theme, setTheme }) {
       return el
     }, `${SITE_URL}/${kind}/`)
 
-    // Error pages must never be indexed, whatever robots.txt says — a soft 404
+    // Error pages must never be indexed, whatever robots.txt says: a soft 404
     // that ranks is worse than one that does not exist.
     if (kind === '404' || kind === '500') {
       setTag('meta[name="robots"]', () => {
@@ -537,7 +537,7 @@ export default function App() {
   /**
    * Cancel any in-flight check, then start a new one with an incremented
    * sequence number. Out-of-order SSE events from the previous request are
-   * ignored — the only writer that wins is the latest sequence id.
+   * ignored: the only writer that wins is the latest sequence id.
    */
   async function runCheck(value) {
     const target = (value || '').trim()
@@ -557,11 +557,11 @@ export default function App() {
 
     const payload = JSON.stringify({ url: target })
 
-    // Try streaming first — fastest UX.
+    // Try streaming first: fastest UX.
     const streamed = await streamCheck(payload, seq)
     if (streamed) {
       // The only setLoading(false) used to live in the fallback's finally
-      // block, which this early return skips — so the spinner ran forever on
+      // block, which this early return skips: so the spinner ran forever on
       // every successful scan.
       if (seqRef.current === seq) setLoading(false)
       return
@@ -631,7 +631,7 @@ export default function App() {
       }
 
       xhr.onreadystatechange = () => {
-        if (seqRef.current !== seq) return // stale request — drop it
+        if (seqRef.current !== seq) return // stale request: drop it
         if (xhr.readyState !== 3 && xhr.readyState !== 4) return
         drain(false)
       }
@@ -640,7 +640,7 @@ export default function App() {
       xhr.ontimeout = () => finish(false)
       xhr.onload = () => {
         if (seqRef.current !== seq) return
-        // A 4xx/5xx still fires onload — the worker returns plain JSON errors
+        // A 4xx/5xx still fires onload: the worker returns plain JSON errors
         // even when SSE was requested. Treat any non-2xx as a stream failure so
         // the caller falls through to the JSON path instead of hanging.
         if (xhr.status < 200 || xhr.status >= 300) return finish(false)
@@ -654,7 +654,7 @@ export default function App() {
       function applyEvent(eventName, data) {
         if (eventName === 'start') return
         // The `error` event carries { error } and no checks array. Guard the
-        // shape — letting .map throw inside an XHR handler escapes the
+        // shape: letting .map throw inside an XHR handler escapes the
         // promise and leaves the request unsettled forever.
         if (eventName === 'error' || !Array.isArray(data?.checks)) return finish(false)
 
@@ -694,15 +694,15 @@ export default function App() {
   const VerdictIcon = presentation?.icon
   const page = window.location.pathname.replace(/^\/+|\/+$/g, '')
   // Anything that is not the homepage and not a known route renders the 404
-  // page. This is what makes dist/404.html — which Cloudflare serves with a
-  // real 404 status for unmatched paths — show the error page rather than a
+  // page. This is what makes dist/404.html: which Cloudflare serves with a
+  // real 404 status for unmatched paths: show the error page rather than a
   // copy of the homepage.
   if (page !== '') {
     return <InfoPage kind={PAGE_ROUTES.includes(page) ? page : '404'} theme={theme} setTheme={setTheme} />
   }
 
   return (
-    // overflow-x:clip, not hidden — `hidden` forces overflow-y to auto, making
+    // overflow-x:clip, not hidden: `hidden` forces overflow-y to auto, making
     // this a scroll container, which silently breaks the sticky header below.
     <div className="min-h-screen [overflow-x:clip] bg-canvas text-ink">
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-ink focus:px-4 focus:py-2 focus:text-on-primary">Skip to content</a>
@@ -734,7 +734,7 @@ export default function App() {
               Is This Website a Scam or Legit?
             </h1>
             <p className="mx-auto mt-4 max-w-xl text-base leading-7 text-muted">
-              Our free <strong className="font-semibold text-ink">scam website checker</strong> analyses domain age, SSL, DNS, reputation databases, Reddit reports, and threat intelligence — in one instant scan.
+              Our free <strong className="font-semibold text-ink">scam website checker</strong> analyses domain age, SSL, DNS, reputation databases, Reddit reports, and threat intelligence: in one instant scan.
             </p>
 
             <div className="mt-6 hidden flex-wrap justify-center gap-2 sm:flex">
@@ -831,7 +831,7 @@ export default function App() {
                   </div>
                   <div className="shrink-0">
                     <p className="font-mono text-[10px] uppercase tracking-wider text-muted">Trust score</p>
-                    <p className="mt-1 text-4xl font-semibold tracking-[-0.06em] text-ink sm:text-5xl">{score ?? '—'}<span className="text-xl text-muted">/100</span></p>
+                    <p className="mt-1 text-4xl font-semibold tracking-[-0.06em] text-ink sm:text-5xl">{score ?? '-'}<span className="text-xl text-muted">/100</span></p>
                     {trust ? (
                       <p className="mt-1 font-mono text-[10px] uppercase tracking-wider text-muted">
                         {trust.confidence} confidence · {trust.sourcesUsed.length} source{trust.sourcesUsed.length === 1 ? '' : 's'}
@@ -844,7 +844,7 @@ export default function App() {
                   </div>
                 </div>
 
-                {/* Why this score — turns an unexplained number into something
+                {/* Why this score: turns an unexplained number into something
                     the user can audit, and makes complaints actionable. */}
                 {trust?.contributions?.length > 0 && (
                   <ul className="mt-4 flex flex-wrap gap-1.5 border-t border-current/15 pt-3">
@@ -899,7 +899,7 @@ export default function App() {
             <span>About this tool</span>
             <ChevronDown className={`size-4 transition-transform duration-200 ${seoExpanded ? 'rotate-180' : ''}`} aria-hidden="true" />
           </button>
-          {/* max-h-0 only clips visually — without aria-hidden/inert the whole
+          {/* max-h-0 only clips visually: without aria-hidden/inert the whole
               guide is still read aloud and tabbable while collapsed. */}
           <div
             id="tool-guide-panel"
