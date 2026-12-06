@@ -25,8 +25,10 @@ import holiday2026 from './holiday-shopping-scams-2026.js'
 import deliveryTexts from './fake-delivery-text-scams.js'
 import charity from './charity-scams-how-to-check-before-you-donate.js'
 import buffett from './warren-buffett-death-scams.js'
+import giftCards from './gift-card-scams.js'
 
 export const GUIDES = [
+  giftCards,
   buffett,
   charity,
   holiday2026,
