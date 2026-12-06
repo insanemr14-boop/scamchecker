@@ -24,8 +24,10 @@ import scammed from './what-to-do-if-you-have-been-scammed-online.js'
 import holiday2026 from './holiday-shopping-scams-2026.js'
 import deliveryTexts from './fake-delivery-text-scams.js'
 import charity from './charity-scams-how-to-check-before-you-donate.js'
+import buffett from './warren-buffett-death-scams.js'
 
 export const GUIDES = [
+  buffett,
   charity,
   holiday2026,
   howToTell,
